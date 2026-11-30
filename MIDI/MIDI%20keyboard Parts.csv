@@ -1,0 +1,39 @@
+Comment,Designator,Footprint,Quantity,LCSC Part #,Details
+4041,U1,,1,,IC: 4041 Quad Buffer/Inverter
+7414,U2,,1,,IC: 7414 Hex Schmitt-trigger Inverter
+Voltage 120,V1,,1,,"Amplitude (V): 120, Waveform: AC, Frequency (Hz): 60, DC Offset: 0, Phase Offset (deg): 0, RMS (V): 84.853"
+Arduino Mega,U3,,1,,3.3V Ports: No
+Arduino Uno,U4,,1,,3.3V Ports: No
+Transistor 251,Q1,,1,,"Beta/hFE: 251, Max Power (W): 0"
+Capacitor 1mF,C27,,1,,"Capacitance (F): 1m, Voltage Rating (V): 50, Initial Vd (V): 1m, Polarized: Yes"
+Capacitor 330nF,"C23,C24,C26",,3,,"Capacitance (F): 330n, Voltage Rating (V): 50, Initial Vd (V): 1m, Polarized: No"
+Capacitor 100nF,"C21,C25",,2,,"Capacitance (F): 100n, Voltage Rating (V): 50, Initial Vd (V): 1m, Polarized: No"
+Capacitor 1nF,"C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20",,20,,"Capacitance (F): 1n, Voltage Rating (V): 50, Initial Vd (V): 1m, Polarized: No"
+Capacitor 10uF,"C29,C30",,2,,"Capacitance (F): 10u, Voltage Rating (V): 50, Initial Vd (V): 1m, Polarized: No"
+Capacitor 47uF,C22,,1,,"Capacitance (F): 47u, Voltage Rating (V): 50, Initial Vd (V): 1m, Polarized: No"
+Capacitor 470uF,C28,,1,,"Capacitance (F): 470u, Voltage Rating (V): 50, Initial Vd (V): 1m, Polarized: Yes"
+Diode 805.904783m,"D1,D2,D3,D4,D5",,5,,"Fwd Voltage @ 1A: 805.904783m, Leakage Current (A): 10f, Max Current (A): 0, Reverse Voltage (V): 0"
+LM7805,U5,,1,,LM7805
+Optocoupler,U6,,1,,Optocoupler
+Mosfet -1,"Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10,Q11,Q12,Q13,Q14,Q15,Q16,Q17,Q18,Q19,Q20,Q21,Q22",,21,,"Threshold Voltage: -1, Beta: 1m, Max Power (W): 0"
+Resistor 33k,R70,,1,,"Resistance (Ω): 33k, Dissipation (W): 2"
+Resistor 10M,R66,,1,,"Resistance (Ω): 10M, Dissipation (W): 2"
+Resistor 100n,R69,,1,,"Resistance (Ω): 100n, Dissipation (W): 2"
+Resistor 5.15k,R75,,1,,"Resistance (Ω): 5.15k, Dissipation (W): 2"
+Resistor 100k,R74,,1,,"Resistance (Ω): 100k, Dissipation (W): 2"
+Resistor 100m,"R71,R72",,2,,"Resistance (Ω): 100m, Dissipation (W): 2"
+Resistor 100,"R21,R23,R25,R27,R29,R31,R33,R35,R37,R39,R41,R43,R45,R47,R49,R51,R53,R55,R57,R59",,20,,"Resistance (Ω): 100, Dissipation (W): 2"
+Resistor 1m,"R67,R68",,2,,"Resistance (Ω): 1m, Dissipation (W): 2"
+Resistor 1M,R62,,1,,"Resistance (Ω): 1M, Dissipation (W): 2"
+Resistor 470,R63,,1,,"Resistance (Ω): 470, Dissipation (W): 2"
+Resistor 39,R64,,1,,"Resistance (Ω): 39, Dissipation (W): 2"
+Resistor 1k,"R1,R2,R3,R4,R5,R6,R7,R8,R9,R10,R11,R12,R13,R14,R15,R16,R17,R18,R19,R20",,20,,"Resistance (Ω): 1k, Dissipation (W): 2"
+Resistor 1.2k,R61,,1,,"Resistance (Ω): 1.2k, Dissipation (W): 2"
+Resistor 10k,"R22,R24,R26,R28,R30,R32,R34,R36,R38,R40,R42,R44,R46,R48,R50,R52,R54,R56,R58,R60,R65,R73",,22,,"Resistance (Ω): 10k, Dissipation (W): 2"
+SPICE Subcircuit,"U7,U8",,2,,SPICE Subcircuit
+Switch,"SW1,SW2,SW3,SW4,SW5,SW6,SW7,SW8,SW9,SW10,SW11,SW12,SW13,SW14,SW15,SW16,SW17,SW18,SW19,SW20",,20,,Momentary: Yes
+SSD1306,"U9,U10",,2,,SSD1306 OLED Display
+Transformer 4H,T2,,1,,"Primary Inductance (H): 4, Coupling Coefficient (%): 99.9, Num Primary Windings: 1, Num Secondary Windings: 1"
+Transformer 4H,T1,,1,,"Primary Inductance (H): 4, Coupling Coefficient (%): 99.9, Num Primary Windings: 35, Num Secondary Windings: 8"
+Zener 805.904783m,D6,,1,,"Fwd Voltage @ 1A: 805.904783m, Zener Voltage @ 5mA: 5.6, Test Current (A): 5m, Leakage Current (A): 5u"
+Zener 805.904783m,D7,,1,,"Fwd Voltage @ 1A: 805.904783m, Zener Voltage @ 5mA: 16.06, Test Current (A): 5m, Leakage Current (A): 5u"
