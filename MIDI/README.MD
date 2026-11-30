@@ -1,3 +1,3 @@
 # MIDI keyboard TX/RX simulation 8μs
 
-<img src="https://github.com/34c1af81-4756-4df1-9819-1e8a98f1a9cb"></img>
+<img src="https://raw.githubusercontent.com/Benitoite/analog/refs/heads/main/MIDI/MIDI%2520keyboard.jpg"></img>
